@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ico binary
+*.heic binary
+*.png binary
+desk/licenses/* -whitespace
